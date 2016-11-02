@@ -40,7 +40,11 @@ that locates the pipette tip and puts it in focus. This could use for example a 
 This is more difficult when the pipette is not in focus, but we could take an intermediate approach,
 such as doing the first placement manually, then letting the automatic procedure take place.
 
-## Coordinated movements
+## Coordinated movements and virtual axes
+
+### Virtual axis
+
+
 
 # Technical notes
 
