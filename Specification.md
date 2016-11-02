@@ -42,9 +42,41 @@ such as doing the first placement manually, then letting the automatic procedure
 
 ## Coordinated movements and virtual axes
 
-### Virtual axis
+### Virtual axes
 
+Typically, one wants to move the MP in a focal plane, but the X axis of the MP is not aligned with the focal plane.
+Thus we want to allow movements along "virtual axes" that are within a focal plane. Or more simply, we want to constrain
+movements within a focal plane. One way would be to have computer controls (keys) that puts the MPs in movement along
+particular directions. But in fact it is simpler to let the user use the physical interface (knobs) and correct the movements so as stay in a fixed focal plane.
 
+### Coordinated movements
+
+These are movements that involved more than 1 MP. For example:
+
+* Moving 1 or 2 MPs together with the microscope focus (Z).
+* Moving the MPs (mounted on stage) in the opposite direction of stage movement, so as to keep them still relative to the microscope.
+
+## Moving MPs to a pointed position
+
+Once MPs are properly calibrated with respect to the stage, it is trivial to allow the user to click or touch a position of the screen, then move the MP to that position. The only issue is the Z dimension, which is not specified. It could be left unchanged.
+
+## Tracking
+
+With moving cells (eg Paramecium), the XY stage (and possibly the MPs on it) are moved so as to keep the cell in focus and in the center.
+
+## Wide-field view
+
+We automatically scan the entire coverslip then build a large image by glueing the different views together.
+One can then zoom in and out in that image, move the stage and/or MPs to a particular point, etc.
+
+## Image processing aids
+
+One could use various image processing tools to:
+* increase contrast
+* get 3D from stereoscopy
+* get 3D from defocus
+* make superresolution images from slightly shifted images
+* locate cells or processes (eg axons) with segmentation
 
 # Technical notes
 
