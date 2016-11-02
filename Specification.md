@@ -31,9 +31,14 @@ focus and in the center.
 We repeat the procedure with a movement along the Y axis, and then the microscope along the Z axis.
 Finally we have 4 measurements, from which can transform the MP coordinates into the reference system
 of the stage. If the MPs are not mounted on the XY stage, then the same procedure can be done with
-a reference point (e.g. cross) on a coverslip put on the stage.
+a reference point (e.g. cross) on a coverslip put on the stage. When the pipette is changed, and in
+case it has different length, recalibration can be done with just the first step.
 
 3. Automatic calibration.
+The same as manual calibration, but the MP is moved automatically with an image processing algorithm
+that locates the pipette tip and puts it in focus. This could use for example a corner detector and an autofocus algorithm.
+This is more difficult when the pipette is not in focus, but we could take an intermediate approach,
+such as doing the first placement manually, then letting the automatic procedure take place.
 
 ## Coordinated movements
 
