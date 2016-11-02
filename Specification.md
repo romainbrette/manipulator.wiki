@@ -17,7 +17,15 @@ The most basic features are:
 
 Device coordinates can be mapped to a common coordinate system, typically the stage and microscope system.
 
-1. Simple approach
+1. Simple approach.
+Angles of the MPs are given by the user. Coordinates in a Cartesian system are calculated, but there will still be an offset between the different devices. In addition this will not be very accurate. We must also trust that the MPs very accurately aligned (eg Y axes are the same for all MPs and the stage).
+
+2. Manual calibration.
+The
+
+3. Automatic calibration.
+
+## Coordinated movements
 
 # Technical notes
 
