@@ -17,6 +17,7 @@ These are controls and displays that should be available at any time:
 * Scan the whole field. This would result in an additional window, or more simply, the camera window could be
 switched between whole field and microscope view.
 * Enable tracking.
+* Image flipping
 * Advanced image processing tools
 
 # Tactile controls
