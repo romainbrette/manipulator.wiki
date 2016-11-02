@@ -76,7 +76,7 @@ One could use various image processing tools to:
 * get 3D from stereoscopy
 * get 3D from defocus
 * make superresolution images from slightly shifted images
-* locate cells or processes (eg axons) with segmentation
+* locate cells or processes (eg axons) with segmentation ("virtual staining")
 
 # Technical notes
 
