@@ -6,7 +6,18 @@ An important point is that XYZ coordinates are relative to each device, and in f
 
 # Features
 
+## Basic features
 
+The most basic features are:
+* Displaying XYZ coordinates on screen.
+* Saving coordinates in memory and on file.
+* Moving the manipulators to saved coordinates.
+
+## Coordinate transforms
+
+Device coordinates can be mapped to a common coordinate system, typically the stage and microscope system.
+
+1. Simple approach
 
 # Technical notes
 
