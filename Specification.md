@@ -60,6 +60,13 @@ These are movements that involved more than 1 MP. For example:
 
 Once MPs are properly calibrated with respect to the stage, it is trivial to allow the user to click or touch a position of the screen, then move the MP to that position. The only issue is the Z dimension, which is not specified. It could be left unchanged.
 
+## Control with gamepad
+
+We could use a gamepad to control the manipulators, for example the [Xbox One controller](https://www.microsoft.com/accessories/fr-fr/products/gaming/xbox-360-controller-for-windows/52a-00002).
+It features two joysticks plus a pad and several buttons.
+In addition there is force feedback (vibration), which we could imagine to couple with either image processing tools
+(eg vibrate when the pipette is in focus) or with manipulator measures (eg vibrate when the tip is at the same Z as the focal plane).
+
 ## Tracking
 
 With moving cells (eg Paramecium), the XY stage (and possibly the MPs on it) are moved so as to keep the cell in focus and in the center.
