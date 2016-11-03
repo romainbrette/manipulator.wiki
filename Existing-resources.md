@@ -2,4 +2,5 @@
 * The autopatcher [project](http://www.autopatcher.org/) and [code](https://github.com/chubykin/AutoPatcher_IG) (check Autopatcher IG).
 * Image processing can be done with [OpenCV](http://opencv.org/).
 * [Kivy](https://kivy.org/) allows writing multitouch GUIs in Python.
-
+* Perin and Markram (2016) [A Computer-assisted Multi-electrode Patch-clamp System](https://www.jove.com/video/50630/a-computer-assisted-multi-electrode-patch-clamp-system).
+* Wu et al (2016) [Integration of autopatching with automated pipette and cell detection in vitro](https://www.ncbi.nlm.nih.gov/pubmed/27385800).
