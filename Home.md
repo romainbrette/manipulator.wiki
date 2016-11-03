@@ -4,4 +4,4 @@
 * [GUI](https://github.com/romainbrette/manipulator/wiki/GUI)
 * [Existing resources](https://github.com/romainbrette/manipulator/wiki/Existing-resources)
 
-I suggest to start with some basic functionality that does not require to capture camera images.
+I suggest to start with some basic functionality that does not require capturing camera images.
