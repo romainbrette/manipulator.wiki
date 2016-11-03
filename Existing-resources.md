@@ -1,5 +1,5 @@
 * Python code to [control Luigs and Neumann SM-5](https://github.com/mgraupe/LuigsAndNeumannSM5)
-* The autopatcher [project](http://www.autopatcher.org/) and [code](https://github.com/chubykin/AutoPatcher_IG) (check Autopatcher IG).
+* The autopatcher [project](http://www.autopatcher.org/) and [code](https://github.com/chubykin/AutoPatcher_IG) (check Autopatcher IG). Check also [Neuromatic devices](http://neuromaticdevices.com/)
 * Image processing can be done with [OpenCV](http://opencv.org/).
 * [Kivy](https://kivy.org/) allows writing multitouch GUIs in Python.
 * Perin and Markram (2016) [A Computer-assisted Multi-electrode Patch-clamp System](https://www.jove.com/video/50630/a-computer-assisted-multi-electrode-patch-clamp-system).
