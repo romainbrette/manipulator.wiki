@@ -2,8 +2,11 @@
 * The autopatcher [project](http://www.autopatcher.org/) and [code](https://github.com/chubykin/AutoPatcher_IG) (check Autopatcher IG). Check also [Neuromatic devices](http://neuromaticdevices.com/)
 * Image processing can be done with [OpenCV](http://opencv.org/).
 * [Kivy](https://kivy.org/) allows writing multitouch GUIs in Python.
+* [ACQ4](http://www.acq4.org/), Python software for electrophysiology.
 
 Papers:
 * Perin and Markram (2016) [A Computer-assisted Multi-electrode Patch-clamp System](https://www.jove.com/video/50630/a-computer-assisted-multi-electrode-patch-clamp-system).
 * Wu et al (2016) [Integration of autopatching with automated pipette and cell detection in vitro](https://www.ncbi.nlm.nih.gov/pubmed/27385800).
 * Kodandaramaiah et al (2016) - [Assembly and operation of the autopatcher for automated intracellular neural recording in vivo](https://www.ncbi.nlm.nih.gov/pubmed/26938115).
+* Novak and Zahradnick (2005) - [Computer-Aided Formation of the Whole-Cell Patch-Clamp Recording Configuration](https://www.ncbi.nlm.nih.gov/pubmed/16308428).
+* Kolb et al (2016) - [Cleaning patch-clamp pipettes for immediate reuse](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5057089/).
