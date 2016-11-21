@@ -6,3 +6,4 @@
 Papers:
 * Perin and Markram (2016) [A Computer-assisted Multi-electrode Patch-clamp System](https://www.jove.com/video/50630/a-computer-assisted-multi-electrode-patch-clamp-system).
 * Wu et al (2016) [Integration of autopatching with automated pipette and cell detection in vitro](https://www.ncbi.nlm.nih.gov/pubmed/27385800).
+* Kodandaramaiah et al (2016) - [Assembly and operation of the autopatcher for automated intracellular neural recording in vivo](https://www.ncbi.nlm.nih.gov/pubmed/26938115).
