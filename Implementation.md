@@ -79,3 +79,5 @@ With a keyboard:
 * Select and remove: Z, S, X
 
 or A, Q for moving/removing manipulator 1; P, M for moving/removing manipulator 2.
+
+Later we can add a "clean" button.
