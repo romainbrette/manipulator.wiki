@@ -67,3 +67,10 @@ Thus we need:
 * OK/Next
 * Cancel/Previous
 * Pipette selection (1,2)
+
+Alternatively (better?):
+* OK
+* Select and move (1 button per manipulator)
+* Select and remove (1 button per manipulator)
+
+With a keyboard:
