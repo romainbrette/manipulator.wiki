@@ -74,3 +74,8 @@ Alternatively (better?):
 * Select and remove (1 button per manipulator)
 
 With a keyboard:
+* OK = Enter or space
+* Select and move: A, Q, W (use colored stickers)
+* Select and remove: Z, S, X
+
+or A, Q for moving/removing manipulator 1; P, M for moving/removing manipulator 2.
