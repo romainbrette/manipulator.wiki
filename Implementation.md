@@ -36,3 +36,13 @@ Then when the pipette is changed:
 3. Move pipette along X axis and calculate template matching of camera image with the saved photo; move along the direction that increases the match, stop at maximum.
 
 Step (3) could optionally be extended to movements along the 3 dimensions to allow for asymetrical changes in tip geometry.
+
+# Safe movements
+
+After a pipette change, assuming the pipette is far from the coverslip:
+1. Calibrate pipette position. Microscope and manipulators are far above the preparation.
+2. Move pipette to safe position: minimum position on X axis of manipulator.
+3. User: move microscope and stage to desired position; pipette will be moved to that position.
+4. Move pipette along Z and Y axes to the intersection between the line going through the desired position and oriented as the X-axis of the manipulator, and the the plane X = 0.
+5. Move pipette along X axis to desired position. Optionally: stop 10 um before.
+6. (After experiment and break) Execute 5 and 4 in reverse.
