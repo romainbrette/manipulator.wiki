@@ -40,6 +40,7 @@ Step (3) could optionally be extended to movements along the 3 dimensions to all
 # Safe movements
 
 After a pipette change, assuming the pipette is far from the coverslip:
+
 1. Calibrate pipette position. Microscope and manipulators are far above the preparation.
 2. Move pipette to safe position: minimum position on X axis of manipulator.
 3. User: move microscope and stage to desired position; pipette will be moved to that position.
