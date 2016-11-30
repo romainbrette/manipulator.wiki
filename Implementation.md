@@ -43,7 +43,27 @@ After a pipette change, assuming the pipette is far from the coverslip:
 
 1. Calibrate pipette position. Microscope and manipulators are far above the preparation.
 2. Move pipette to safe position: minimum position on X axis of manipulator.
-3. User: move microscope and stage to desired position; pipette will be moved to that position.
+3. User: move microscope and stage to desired position (possibly previous one); pipette will be moved to that position.
 4. Move pipette along Z and Y axes to the intersection between the line going through the desired position and oriented as the X-axis of the manipulator, and the the plane X = 0.
 5. Move pipette along X axis to desired position. Optionally: stop 10 um before.
 6. (After experiment and break) Execute 5 and 4 in reverse.
+
+# User controls
+
+The goal is to minimize the number of user controls.
+The typical user sequence is:
+
+* Calibrate pipettes: free manipulator movements (hardware) then click "OK" when tip is centered. Manipulator number could be automatically detected from position changes.
+* Possibly going down to previous position ("OK"?).
+* Possibly free microscope movement (hardware).
+* Select pipette (numbers or up/down).
+* Move pipette to centered region (click "OK"?).
+* Do the experimental protocol.
+* Select and remove pipette (click "Remove/Cancel").
+* Change pipette, recalibrate ("ok").
+* Move microscope and pipette down ("ok", "ok")
+
+Thus we need:
+* OK/Next
+* Cancel/Previous
+* Pipette selection (1,2)
