@@ -5,7 +5,7 @@
 * The relation between pipette tip and reference system is determined by a normalized vector and tip position along the X axis.
 * If calibration is manual, it is not necessary to know the camera coordinate system.
 
-# Calibration procedure
+# Manual calibration procedure
 
 This works only for manipulators fixed on the XY stage.
 
@@ -20,3 +20,12 @@ This works only for manipulators fixed on the XY stage.
 9. Calculate affine coordinate transform.
 
 When pipette is changed, repeat (1-2).
+
+# Automatic calibration procedure
+
+1-2 as in manual calibration procedure.
+3. Take a photo.
+3-9 as in manual calibration procedure.
+
+ User: move the pipette tip in
+Same as manual calibration procedure, except.
