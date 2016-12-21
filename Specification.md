@@ -22,14 +22,15 @@ Device coordinates can be mapped to a common coordinate system, typically the st
 This procedure assumes that the MPs are mounted on the XY stage.
 The XY stage and microscope are moved to a reference position.
 Then the user brings the MP (with a pipette) in the center of the field and in focus.
-The center is indicated by a cross on the screen.
+The center is indicated by a cross on the screen, or the user by simply use the camera software, and use a window corner as the point of reference.
 We record the XYZ coordinates of the MP.
-Then the stage is moved by a fixed amount (say 50 um) along the X axis. The user moves the MP back in
-focus and in the center.
-We repeat the procedure with a movement along the Y axis, and then the microscope along the Z axis.
-Finally we have 4 measurements, from which can transform the MP coordinates into the reference system
-of the stage. If the MPs are not mounted on the XY stage, then the same procedure can be done with
-a reference point (e.g. cross) on a coverslip put on the stage. When the pipette is changed, and in
+Then the user moves the MP to another point, and then the stage and focal plane are moved so as put the pipette in the same visual position as before. With 4 points, we obtain enough information to calculate the transformation between coordinate systems.
+
+To this efficiently and accurately, the best way is to use a 2-step method:
+* First
+* Second
+
+When the pipette is changed, and in
 case it has different length, recalibration can be done with just the first step.
 
 2. Automatic calibration.
@@ -54,34 +55,10 @@ These are movements that involved more than 1 MP. For example:
 * Moving 1 or 2 MPs together with the microscope focus (Z).
 * Moving the MPs (mounted on stage) in the opposite direction of stage movement, so as to keep them still relative to the microscope.
 
-## Moving MPs to a pointed position
-
-Once MPs are properly calibrated with respect to the stage, it is trivial to allow the user to click or touch a position of the screen, then move the MP to that position. The only issue is the Z dimension, which is not specified. It could be left unchanged.
-
 ## Control with gamepad
 
 We could use a gamepad to control the manipulators, for example the [Xbox One controller](https://www.microsoft.com/accessories/fr-fr/products/gaming/xbox-360-controller-for-windows/52a-00002).
 It features two joysticks plus a pad and several buttons.
-In addition there is force feedback (vibration), which we could imagine to couple with either image processing tools
-(eg vibrate when the pipette is in focus) or with manipulator measures (eg vibrate when the tip is at the same Z as the focal plane).
-
-## Tracking
-
-With moving cells (eg Paramecium), the XY stage (and possibly the MPs on it) are moved so as to keep the cell in focus and in the center.
-
-## Wide-field view
-
-We automatically scan the entire coverslip then build a large image by glueing the different views together.
-One can then zoom in and out in that image, move the stage and/or MPs to a particular point, etc.
-
-## Image processing aids
-
-One could use various image processing tools to:
-* increase contrast
-* get 3D from stereoscopy
-* get 3D from defocus
-* make superresolution images from slightly shifted images
-* locate cells or processes (eg axons) with segmentation ("virtual staining")
 
 # Technical notes
 
