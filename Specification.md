@@ -24,41 +24,35 @@ The XY stage and microscope are moved to a reference position.
 Then the user brings the MP (with a pipette) in the center of the field and in focus.
 The center is indicated by a cross on the screen, or the user by simply use the camera software, and use a window corner as the point of reference.
 We record the XYZ coordinates of the MP.
-Then the user moves the MP to another point, and then the stage and focal plane are moved so as put the pipette in the same visual position as before. With 4 points, we obtain enough information to calculate the transformation between coordinate systems.
+Then the user moves jointly the MP and stage to another point, so as put the pipette in the same visual position as before. With 4 points, we obtain enough information to calculate the transformation between coordinate systems.
 
 To this efficiently and accurately, the best way is to use a 2-step method:
-* First
-* Second
+* A first calibration where the pipette stays within the field of view.
+* A second calibration with large movements (eg 2 mm), where results of the first calibration is used to move automatically the pipette to the target position.
 
 When the pipette is changed, and in
 case it has different length, recalibration can be done with just the first step.
 
 2. Automatic calibration.
-The same as manual calibration, but the MP is moved automatically with an image processing algorithm
-that locates the pipette tip and puts it in focus. This could use for example a corner detector and an autofocus algorithm.
-This is more difficult when the pipette is not in focus, but we could take an intermediate approach,
-such as doing the first placement manually, then letting the automatic procedure take place.
+The same as manual calibration, but the MP is moved automatically with an image processing algorithm. The simplest option is to use template matching:
+* First the user puts the pipette tip in the center and in focus.
+* Photos are taken at different Z positions around this position.
+* Template matching is used to locate the tip on the screen.
 
-## Coordinated movements and virtual axes
+The same 2-step method as above can be used.
 
-### Virtual axes
-
-Typically, one wants to move the MP in a focal plane, but the X axis of the MP is not aligned with the focal plane.
-Thus we want to allow movements along "virtual axes" that are within a focal plane. Or more simply, we want to constrain
-movements within a focal plane. One way would be to have computer controls (keys) that puts the MPs in movement along
-particular directions. But in fact it is simpler to let the user use the physical interface (knobs) and correct the movements so as stay in a fixed focal plane.
-
-### Coordinated movements
-
-These are movements that involved more than 1 MP. For example:
-
-* Moving 1 or 2 MPs together with the microscope focus (Z).
-* Moving the MPs (mounted on stage) in the opposite direction of stage movement, so as to keep them still relative to the microscope.
+Note that here we are looking for a transformation from (XYZ manipulator, XY stage) -> (XY screen, focal Z).
 
 ## Control with gamepad
 
 We could use a gamepad to control the manipulators, for example the [Xbox One controller](https://www.microsoft.com/accessories/fr-fr/products/gaming/xbox-360-controller-for-windows/52a-00002).
 It features two joysticks plus a pad and several buttons.
+
+### Virtual axes
+
+Typically, one wants to move the MP in a focal plane, but the X axis of the MP is not aligned with the focal plane.
+Thus we want to allow movements along "virtual axes" that are within a focal plane. Or more simply, we want to constrain
+movements within a focal plane. This could be done with the pad of the game controller.
 
 # Technical notes
 
