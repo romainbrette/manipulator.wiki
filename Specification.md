@@ -14,6 +14,13 @@ The goal is to move the manipulators to precise positions relative to the stage 
 
 In addition, the movements must be safe. A simple idea is: first move on the focal plane, then along the X-axis of the manipulator.
 
+## Safety controls
+
+We want to:
+* avoid collisions between pipettes, and with the objective
+* avoid collisions of pipette on the coverslip
+* alert when a given stage position is not reachable by a pipette
+
 ## Coordinate transforms
 
 Device coordinates can be mapped to a common coordinate system, typically the stage and microscope system, or the camera system.
