@@ -8,19 +8,17 @@ An important point is that XYZ coordinates are relative to each device, and in f
 
 ## Basic features
 
-The most basic features are:
-* Displaying XYZ coordinates on screen.
-* Saving coordinates in memory and on file.
-* Moving the manipulators to saved coordinates.
+The goal is to move the manipulators to precise positions relative to the stage or camera view, either:
+* clicking on a screen position
+* moving the manipulator to a predefined screen position (eg center or other)
+
+In addition, the movements must be safe. A simple idea is: first move on the focal plane, then along the X-axis of the manipulator.
 
 ## Coordinate transforms
 
-Device coordinates can be mapped to a common coordinate system, typically the stage and microscope system.
+Device coordinates can be mapped to a common coordinate system, typically the stage and microscope system, or the camera system.
 
-1. Simple approach.
-Angles of the MPs are given by the user. Coordinates in a Cartesian system are calculated, but there will still be an offset between the different devices. In addition this will not be very accurate. We must also trust that the MPs very accurately aligned (eg Y axes are the same for all MPs and the stage). In summary, the simple approach is not great.
-
-2. Manual calibration.
+1. Manual calibration.
 This procedure assumes that the MPs are mounted on the XY stage.
 The XY stage and microscope are moved to a reference position.
 Then the user brings the MP (with a pipette) in the center of the field and in focus.
@@ -34,7 +32,7 @@ of the stage. If the MPs are not mounted on the XY stage, then the same procedur
 a reference point (e.g. cross) on a coverslip put on the stage. When the pipette is changed, and in
 case it has different length, recalibration can be done with just the first step.
 
-3. Automatic calibration.
+2. Automatic calibration.
 The same as manual calibration, but the MP is moved automatically with an image processing algorithm
 that locates the pipette tip and puts it in focus. This could use for example a corner detector and an autofocus algorithm.
 This is more difficult when the pipette is not in focus, but we could take an intermediate approach,
