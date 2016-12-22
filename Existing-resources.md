@@ -3,7 +3,7 @@
 * Image processing can be done with [OpenCV](http://opencv.org/).
 * [Kivy](https://kivy.org/) allows writing multitouch GUIs in Python.
 * [ACQ4](http://www.acq4.org/), Python software for electrophysiology. Includes code for Scientifica and Sutter manipulators.
-* Joysticks (eg XBox controller) can be accessed with [Pygame](http://www.pygame.org/hifi.html) and [Inputs](https://pypi.python.org/pypi/inputs).
+* Joysticks (eg XBox controller) can be accessed with [Pygame](http://www.pygame.org/hifi.html) and [Inputs](https://pypi.python.org/pypi/inputs). Also some [simple Python module for the XBox 360 controller](https://github.com/r4dian/Xbox-360-Controller-for-Python/blob/master/xinput.py).
 
 Papers:
 * Perin and Markram (2016) [A Computer-assisted Multi-electrode Patch-clamp System](https://www.jove.com/video/50630/a-computer-assisted-multi-electrode-patch-clamp-system).
