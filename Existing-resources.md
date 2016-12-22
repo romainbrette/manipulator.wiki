@@ -3,6 +3,7 @@
 * Image processing can be done with [OpenCV](http://opencv.org/).
 * [Kivy](https://kivy.org/) allows writing multitouch GUIs in Python.
 * [ACQ4](http://www.acq4.org/), Python software for electrophysiology.
+* Joysticks (eg XBox controller) can be accessed with .
 
 Papers:
 * Perin and Markram (2016) [A Computer-assisted Multi-electrode Patch-clamp System](https://www.jove.com/video/50630/a-computer-assisted-multi-electrode-patch-clamp-system).
