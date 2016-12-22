@@ -2,7 +2,7 @@
 * The autopatcher [project](http://www.autopatcher.org/) and [code](https://github.com/chubykin/AutoPatcher_IG) (check Autopatcher IG). Check also [Neuromatic devices](http://neuromaticdevices.com/)
 * Image processing can be done with [OpenCV](http://opencv.org/).
 * [Kivy](https://kivy.org/) allows writing multitouch GUIs in Python.
-* [ACQ4](http://www.acq4.org/), Python software for electrophysiology.
+* [ACQ4](http://www.acq4.org/), Python software for electrophysiology. Includes code for Scientifica and Sutter manipulators.
 * Joysticks (eg XBox controller) can be accessed with .
 
 Papers:
