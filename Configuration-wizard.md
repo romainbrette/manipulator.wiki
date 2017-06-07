@@ -1,6 +1,8 @@
 This is a GUI that configures the hardware and the coordinate systems.
 
-The sequential procedure is as follows:
+The sequential procedure is as follows.
+
+### Hardware configuration
 1. Choose hardware model for the manipulators. Currently we have Luigs & Neumann SM-5, SM-10.
 2. Choose COM port for the manipulators. A list is displayed.
 3. Test the COM port. A command is sent (eg position check). If not working, back to 1/2.
