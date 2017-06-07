@@ -7,3 +7,5 @@ The sequential procedure is as follows:
 4. Choose hardware model for the microscope. Currently we have SM-10 (integrated to manipulator) and Leica.
 5. Choose COM port for the microscope (Leica). A list is displayed.
 6. Test the COM port for the microscope.
+7. Define the configuration: number of XYZ manipulators, number of XY stages.
+8. Program moves each axis in turn, user assigns to manipulator or stage.
