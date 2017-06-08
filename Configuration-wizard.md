@@ -4,13 +4,13 @@ The configuration file contains everything including hardware specification and 
 The sequential procedure is as follows.
 
 ### Hardware configuration
-1. Choose hardware model for the manipulators. Currently we have Luigs & Neumann SM-5, SM-10.
-2. Choose COM port for the manipulators. A list is displayed.
-3. Test the COM port. A command is sent (eg position check). If not working, back to 1/2.
-4. Choose hardware model for the microscope. Currently we have SM-10 (integrated to manipulator) and Leica.
-5. Choose COM port for the microscope (Leica). A list is displayed.
-6. Test the COM port for the microscope.
-7. Define the configuration: number of XYZ manipulators, number of XY stages.
+1. User chooses the hardware model for the manipulators. Currently we have Luigs & Neumann SM-5, SM-10.
+2. User chooses COM port for the manipulators from a list.
+3. Program tests the COM port. A command is sent (eg position check). If not working, back to 1/2.
+4. User chooses hardware model for the microscope. Currently we have SM-10 (integrated to manipulator) and Leica.
+5. User chooses COM port for the microscope (Leica) from a list.
+6. Program tests the COM port for the microscope.
+7. User defines the configuration: number of XYZ manipulators, number of XY stages.
 8. Program moves each axis in turn, user assigns to manipulator or stage.
 
 Hardware configuration could be skipped if already configured.
@@ -25,7 +25,7 @@ Hardware configuration could be skipped if already configured.
 6. Program determines the manipulator-to-camera matrix with movements along XYZ axes plus compensatory movements of microscope and attached stage (if existent).
 
 ### Objective calibration
-Alternatively to one full calibration for each objective, we could have a simple matrix transformation (camera/Z to camera/Z). Objective calibration could be done as follows:
+Alternatively to one full calibration for each objective, we could have a simple matrix transformation to a reference objective (camera/Z to camera/Z). Objective calibration could be done as follows:
 1. User puts a coverslip in focus, possibly with a cross drawn on it. Focus could be automatized.
 2. A photo is taken.
 3. User changes the objective.
@@ -34,8 +34,8 @@ Alternatively to one full calibration for each objective, we could have a simple
 
 With this procedure, we have a hierarchical data structure:
 1. Hardware configuration is general.
-2. Objective calibration is also general, but depends on hardware.
-3. Manipulator calibration is relative to a main objective, and is changed quite often.
+2. Objective calibration depends on hardware but not on manipulators.
+3. Manipulator calibration is relative to a main objective, and is changed relatively often (when the angle is changed).
 
 ### Coverslip/chamber measurement
 This is used to determine the bottom plane:
@@ -43,4 +43,4 @@ This is used to determine the bottom plane:
 2. User focuses on 3 distant points on the coverslip.
 3. Program calculates coverslip plane.
 
-This could also be automated with an autofocus.
+(2) could be automated with an autofocus.
