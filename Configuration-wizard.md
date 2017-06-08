@@ -1,12 +1,7 @@
 This is a GUI that configures the hardware and the coordinate systems.
+The configuration file contains everything including hardware specification and coordinate systems. Alternatively, we could have a single configuration file, with automatic backups.
 
 The sequential procedure is as follows.
-
-### File selection
-1. User selects a configuration file or creates a new one. There could be a folder in the home directory. There is a default file.
-2. The configuration can be copied in a new file.
-
-The configuration file contains everything including hardware specification and coordinate systems. Alternatively, we could have a single configuration file, with automatic backups.
 
 ### Hardware configuration
 1. Choose hardware model for the manipulators. Currently we have Luigs & Neumann SM-5, SM-10.
